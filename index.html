@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> BearuCoin - Meme Coin</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: #0d1117;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://i.imgur.com/7Vb6HVa.png');
+            opacity: 0.2;
+            animation: moveStars 40s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes moveStars {
+            0% { background-position: 0 0; }
+            100% { background-position: -2000px -2000px; }
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: #161b22;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 5px;
+            animation: glow 3s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #58a6ff; }
+            to { text-shadow: 0 0 25px #00eaff; }
+        }
+
+        nav {
+            background: #21262d;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            margin: 15px;
+            text-decoration: none;
+            color: #58a6ff;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: cyan;
+            text-shadow: 0 0 10px cyan;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: #161b22;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,255,255,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(0,255,255,0.3);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #58a6ff;
+            color: black;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: cyan;
+            box-shadow: 0 0 15px cyan;
+        }
+
+        .bear {
+            width: 150px;
+            margin: auto;
+            display: block;
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            background: #21262d;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <img class="bear" src="https://i.imgur.com/sf8vvqf.png" alt="Bear Logo">
+    <h1>🐻 BearuCoin</h1>
+    <p>The Funniest & Strongest Bear Meme Coin on Blockchain</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#social">Social</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="about">
+        <h2>🔥 About BlockBear v2</h2>
+        <p><b>BlockBear v2</b> adalah meme coin bertema beruang blockchain dengan vibes lucu & komunitas solid.</p>
+        <p>Tujuan: jadi meme coin beruang paling viral selanjutnya!</p>
+    </div>
+
+    <div class="card" id="tokenomics">
+        <h2>📊 Tokenomics</h2>
+        <ul>
+            <li>Total Supply: <b>1,000,000,000 BlockBear</b></li>
+            <li>Liquidity: Locked</li>
+            <li>Tax: 0%</li>
+            <li>Network: Solana</li>
+        </ul>
+    </div>
+
+    <div class="card" id="social">
+        <h2>🌐 Social Media</h2>
+        <p>Gabung komunitas BearuCoin:</p>
+
+        <a class="btn" href="https://t.me/+SiDaTbI3YYtiZjE1" target="_blank">Telegram</a>
+
+        <a class="btn" href="https://x.com/yogatyui35447?t=BRJe6LdtaxLj11EjtZTc-g&s=09" target="_blank">
+            Twitter (X)
+        </a>
+
+        <a class="btn" href="#" target="_blank">Explorer</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 BearuCoin — Meme Coin Revolution 🚀
+</footer>
+
+</body>
+</html>
